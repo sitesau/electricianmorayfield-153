@@ -1,0 +1,22 @@
+{
+  "wheel_id": 1130,
+  "structure": "umbrella",
+  "slug": "electricianmorayfield-153",
+  "project": "electrician-morayfield-706c99ec9f9a10cf491160f72638716ef41a6954",
+  "parent_t1_ref": "electricianmorayfield-006",
+  "node_role": "buffer",
+  "money_target": "electricianmorayfield.au",
+  "primary_kw": "electrician morayfield",
+  "intended_url": "https://aumedia.neocities.org/electrician-morayfield-706c99ec9f9a10cf491160f72638716ef41a6954/",
+  "tier": "T2",
+  "writeback_nonce": "b71ef5564d6996aa",
+  "links": [
+    {
+      "target_url": "https://electrician-morayfield-electricianmorayfield-006-59e75d.gitlab.io/",
+      "anchor": "this electrician morayfield resource",
+      "rel": "follow",
+      "target_type": "cloud",
+      "anchor_type": "partial"
+    }
+  ]
+}
